@@ -1,0 +1,12 @@
+name: hyp3_proc
+channels:
+  - conda-forge
+dependencies:
+  - python=3.11
+  - gdal
+  - rasterio
+  - dask
+  - affine
+  - numpy
+  - matplotlib
+  - hyp3_sdk
